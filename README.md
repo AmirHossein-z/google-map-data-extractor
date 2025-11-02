@@ -2,7 +2,7 @@
 
 This project users google-maps-scraper-1.8.5 for scraping the google-map as a browser client.[link](https://github.com/gosom/google-maps-scraper)
 
-*for installing project dependencies:*
+for installing project dependencies:
 
 ```python
 python3 -m venv venv
@@ -12,13 +12,13 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-*for running the project, just run the following command:*
+for running the project, just run the following command:
 
 ```bash
 bash run.sh
 ```
 
-## Important note
+## ⚠️ Important warning
 
 This script was writen as a hobby project. Scraping google map is an illegal action(for some cases) and running this script for commercial usecase might have bad consequences for you:
 
@@ -26,7 +26,7 @@ This script was writen as a hobby project. Scraping google map is an illegal act
 
 ## Special thanks
 
-google-map-scraper [link](https://github.com/gosom/google-maps-scraper)
+[google-map-scraper](https://github.com/gosom/google-maps-scraper)
 
 ## Note
 
