@@ -1,6 +1,6 @@
 # Google map data extractor
 
-This project users google-maps-scraper-1.8.5 for scraping the google-map as a browser client.[link](https://github.com/gosom/google-maps-scraper)
+This project users [google-maps-scraper-1.8.5](https://github.com/gosom/google-maps-scraper) for scraping the google-map as a browser client.
 
 for installing project dependencies:
 
